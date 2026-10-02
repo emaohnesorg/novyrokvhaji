@@ -15,7 +15,7 @@ public class Sachy {
         veze[1].rada = 1;
         veze[1].sloupec = 'h';
 
-        Kun[] kone = new Kun[2];
+
         kone[0] = new Kun('b', 1);
         kone[1] = new Kun('g', 1);
 
